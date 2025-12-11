@@ -1,8 +1,8 @@
 // Placeholder service for posts
 
 const posts = [
-  { id: 1, title: 'First post', body: 'Hello world' },
-  { id: 2, title: 'Second post', body: 'Another post' }
+  { id: 1, title: 'The World', body: 'Hello world' },
+  { id: 2, title: 'Welcome Dovakin', body: 'Skyrim world intialised ' }
 ];
 
 const listPosts = async () => posts;
